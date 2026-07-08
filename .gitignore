@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Empty scaffolding subfolder (safe to delete manually)
+atelier-muscat/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
